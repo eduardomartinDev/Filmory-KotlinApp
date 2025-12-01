@@ -265,11 +265,11 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ## 👨‍💻 Autor
 
-Desenvolvido com ❤️ por **Eduardo Martin**
+**Eduardo Martin**
 
 ---
 
-## 🙏 Agradecimentos
+## 🤳🏼 Dependências
 
 - [TMDB](https://www.themoviedb.org/) - API de filmes e séries
 - [Supabase](https://supabase.com/) - Backend as a Service
