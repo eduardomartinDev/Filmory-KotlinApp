@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Filmory</string>
+    
+    <!-- Firebase Google Sign-In -->
+    <!-- IMPORTANTE: Substitua pelo seu Web Client ID do Firebase Console -->
+    <!-- Vá em: Firebase Console > Project Settings > General > Web API Key -->
+    <!-- Ou: Google Cloud Console > Credentials > OAuth 2.0 Client IDs (tipo "Web application") -->
+    <string name="default_web_client_id">917155380386-ous2r4gaubbvafgpbhqi9btpodcsvr65.apps.googleusercontent.com</string>
+</resources>

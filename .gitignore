@@ -1,0 +1,65 @@
+# Gradle files
+gradle.properties
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# APK files
+*.apk
+*.ap_
+*.aab
+
+# DEX files
+*.dex
+*.class
+
+# Build directories
+bin/
+gen/
+out/
+.gradle/
+build/
+
+# Log files
+*.log
+*.nav
+*.orig
+*.rej
+*.swp
+*.bak
+*~
+
+# IDE files
+.idea/
+.idea/*
+*.iws
+*.ipr
+*.iml
+.project
+.classpath
+.settings/
+
+# ⚠️ IMPORTANT: Protect sensitive files
+# Uncomment these lines BEFORE pushing to GitHub:
+
+# Supabase credentials (CRITICAL!)
+app/src/main/java/com/filmory/data/supabase/SupabaseClient.kt
+
+# Environment variables
+.env
+local.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
